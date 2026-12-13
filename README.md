@@ -16,6 +16,7 @@
 ### Projects here
 | Project | What it shows |
 |---|---|
+| ⭐ [dbt-bigquery-analytics](https://github.com/akshayabalan96/dbt-bigquery-analytics) | dbt + BigQuery star schema: incremental facts, SCD2 snapshot, data contracts, unit and reconciliation tests, CI on every PR |
 | [image-search](https://github.com/akshayabalan96/image-search) | FastAPI backend for visual similarity search with OpenAI CLIP embeddings |
 | [Bankruptcy-Prediction---Machine-Learning](https://github.com/akshayabalan96/Bankruptcy-Prediction---Machine-Learning) | Logistic regression and SVM on 43K Polish company records with a ~4.8% positive class |
 | [Statistical-Modelling-Project](https://github.com/akshayabalan96/Statistical-Modelling-Project) | Regression analysis of fires vs thefts across 42 Chicago zip codes |
